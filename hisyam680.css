@@ -1,0 +1,289 @@
+/* hisyam680.css - Style Form Feedback Hisyam NIM 680 */
+
+.formwrapper680 {
+    padding: 20px 24px 24px;
+}
+
+.formgroup680 {
+    margin-bottom: 14px;
+}
+
+.formlabel680 {
+    display: block;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #8888aa;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 6px;
+}
+
+.forminput680,
+.formselect680,
+.formtextarea680 {
+    width: 100%;
+    background: rgba(255,255,255,0.05);
+    border: 1.5px solid rgba(255,255,255,0.1);
+    border-radius: 10px;
+    padding: 10px 14px;
+    color: #e0e0ff;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.95rem;
+    outline: none;
+    transition: all 0.25s ease;
+    resize: vertical;
+}
+.forminput680:focus,
+.formselect680:focus,
+.formtextarea680:focus {
+    border-color: #ff6b35;
+    background: rgba(255,107,53,0.06);
+    box-shadow: 0 0 0 3px rgba(255,107,53,0.12);
+}
+.forminput680::placeholder,
+.formtextarea680::placeholder { color: #555577; }
+.formselect680 option { background: #1a1a2e; color: #e0e0ff; }
+
+/* Star Rating */
+.formstargroup680 {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 6px;
+}
+.formstar680 {
+    font-size: 2rem;
+    color: rgba(255,255,255,0.15);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    user-select: none;
+    line-height: 1;
+}
+.formstar680.active680,
+.formstar680.hover680 {
+    color: #ffd700;
+    text-shadow: 0 0 12px rgba(255,215,0,0.6);
+    transform: scale(1.15);
+}
+.formratinglabel680 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.82rem;
+    color: #8888aa;
+    display: block;
+    margin-top: 4px;
+}
+
+/* Checkboxes */
+.formcheckgroup680 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.formcheck680 {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #e0e0ff;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.88rem;
+    cursor: pointer;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 8px;
+    padding: 5px 12px;
+    transition: all 0.2s ease;
+}
+.formcheck680 input[type="checkbox"] {
+    width: 14px;
+    height: 14px;
+    accent-color: #ff6b35;
+    cursor: pointer;
+}
+.formcheck680:hover {
+    border-color: rgba(255,107,53,0.4);
+    background: rgba(255,107,53,0.06);
+}
+
+/* Radio Buttons */
+.formradiogroup680 {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.formradio680 { cursor: pointer; }
+.formradio680 input[type="radio"] { display: none; }
+.radiobox680 {
+    display: inline-block;
+    padding: 7px 14px;
+    border-radius: 8px;
+    border: 1.5px solid rgba(255,107,53,0.25);
+    color: #8888aa;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.88rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    user-select: none;
+}
+.formradio680 input[type="radio"]:checked + .radiobox680 {
+    background: rgba(255,107,53,0.2);
+    border-color: #ff6b35;
+    color: #ff8c5a;
+    box-shadow: 0 0 12px rgba(255,107,53,0.25);
+}
+.radiobox680:hover {
+    border-color: #ff6b35;
+    color: #ff8c5a;
+}
+
+.formbtn680 {
+    width: 100%;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #ff6b35, #ff8c42);
+    color: #fff;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 6px;
+}
+.formbtn680:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 0 25px rgba(255,107,53,0.45);
+}
+.formbtn680:disabled { opacity: 0.7; cursor: not-allowed; }
+
+/* ===== RESULT AREA ===== */
+.formresult680 { margin-top: 16px; }
+
+.resultsuccess680 {
+    background: linear-gradient(135deg, rgba(255,107,53,0.1), rgba(255,140,66,0.06));
+    border: 1px solid rgba(255,107,53,0.35);
+    border-radius: 14px;
+    padding: 20px;
+}
+.resultbadge680 {
+    font-family: 'Orbitron', monospace;
+    font-size: 0.88rem;
+    color: #ff6b35;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+.resultrating680 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+    font-size: 1.3rem;
+}
+.resultrating680 span {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.9rem;
+    color: #ffd700;
+    font-weight: 700;
+}
+.resultlist680 { display: flex; flex-direction: column; gap: 5px; margin-bottom: 12px; }
+.resultrow680 {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 5px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    gap: 10px;
+}
+.resultrow-full680 { flex-direction: column; gap: 4px; }
+.resultrow680 span { font-size: 0.78rem; color: #8888aa; min-width: 80px; }
+.resultrow680 strong { font-size: 0.88rem; color: #e0e0ff; text-align: right; }
+.resultrow-full680 strong { text-align: left; }
+.resultmsg680 {
+    font-size: 0.82rem;
+    color: #8888aa;
+    margin: 0;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.resulterror680 {
+    background: rgba(255,50,50,0.1);
+    border: 1px solid rgba(255,50,50,0.3);
+    border-radius: 10px;
+    padding: 14px 18px;
+    color: #ff8888;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 600;
+}
+
+/* ===== OOP DEMO OUTPUT (Daftar Feedback) ===== */
+.oopdemo680 {
+    background: linear-gradient(135deg, rgba(255,107,53,0.08), rgba(255,140,66,0.05));
+    border: 1px solid rgba(255,107,53,0.3);
+    border-radius: 14px;
+    padding: 16px 18px;
+    margin-bottom: 18px;
+}
+.oopdemo680 h4 {
+    font-family: 'Orbitron', monospace;
+    font-size: 0.88rem;
+    color: #ff6b35;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.oopdemo680 ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.oopdemo680 li {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.85rem;
+    color: #e0e0ff;
+    padding: 8px 12px;
+    background: rgba(255,255,255,0.04);
+    border-left: 3px solid #ff6b35;
+    border-radius: 6px;
+}
+
+/* ===== TAMBAHAN: Kartu tersendiri untuk tiap item Daftar Feedback ===== */
+/* Blok ini murni tambahan, tidak mengubah/menghapus style yang sudah ada di atas */
+.riwayatcard680 {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.riwayatrow680 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 2px 0;
+}
+.riwayatrow-full680 {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+}
+.riwayatlabel680 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.72rem;
+    color: #8888aa;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+.riwayatvalue680 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.85rem;
+    color: #e0e0ff;
+    font-weight: 700;
+    text-align: right;
+}
+.riwayatvalue-full680 {
+    text-align: left;
+    font-weight: 600;
+}

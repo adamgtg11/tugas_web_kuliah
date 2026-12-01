@@ -1,0 +1,222 @@
+/* ===================================================
+   login.css - Stylesheet untuk halaman Login & Dashboard
+   Sengaja dibuat file BARU & TERPISAH dari kelompok3.css,
+   supaya style lama tidak diubah sama sekali. Warna, font,
+   dan komponen di sini SENGAJA meniru variabel yang sudah
+   ada di kelompok3.css (cyan #00d4ff, ungu #7b2ff7, dst)
+   supaya halaman Login/Dashboard terasa satu kesatuan
+   dengan website RentaPS.
+=================================================== */
+
+:root {
+    --loginprimary: #00d4ff;
+    --loginsecondary: #7b2ff7;
+    --loginaccent: #ff6b35;
+    --logindark: #0a0a1a;
+    --logindarker: #05050f;
+    --logingray: #1a1a2e;
+    --logintext: #e0e0ff;
+    --logintextmuted: #8888aa;
+    --loginfontdisplay: 'Orbitron', monospace;
+    --loginfontmain: 'Rajdhani', sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+.loginpage-body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: var(--loginfontmain);
+    background: radial-gradient(circle at 20% 20%, rgba(0,212,255,0.12), transparent 40%),
+                radial-gradient(circle at 80% 80%, rgba(123,47,247,0.12), transparent 40%),
+                var(--logindarker);
+    color: var(--logintext);
+    position: relative;
+    overflow: hidden;
+}
+
+.authcard {
+    position: relative;
+    z-index: 1;
+    background: var(--logingray);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 20px;
+    padding: 40px 36px;
+    width: 360px;
+    max-width: 90vw;
+    box-shadow: 0 0 40px rgba(0,212,255,0.12);
+    text-align: center;
+}
+
+.authlogo {
+    font-size: 2.6rem;
+    margin-bottom: 6px;
+}
+
+.authbrand {
+    font-family: var(--loginfontdisplay);
+    font-size: 1.4rem;
+    font-weight: 700;
+    background: linear-gradient(135deg, var(--loginprimary), var(--loginsecondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 4px;
+}
+
+.authsubtitle {
+    font-size: 0.85rem;
+    color: var(--logintextmuted);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 26px;
+}
+
+.authgroup {
+    text-align: left;
+    margin-bottom: 16px;
+}
+
+.authlabel {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 700;
+    color: var(--logintextmuted);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 6px;
+}
+
+.authinput {
+    width: 100%;
+    background: rgba(255,255,255,0.05);
+    border: 1.5px solid rgba(255,255,255,0.1);
+    border-radius: 10px;
+    padding: 11px 14px;
+    color: var(--logintext);
+    font-family: var(--loginfontmain);
+    font-size: 0.95rem;
+    outline: none;
+    transition: all 0.25s ease;
+}
+.authinput:focus {
+    border-color: var(--loginprimary);
+    background: rgba(0,212,255,0.06);
+    box-shadow: 0 0 0 3px rgba(0,212,255,0.12);
+}
+.authinput::placeholder { color: #555577; }
+
+.authbtn {
+    width: 100%;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, var(--loginprimary), var(--loginsecondary));
+    color: #fff;
+    font-family: var(--loginfontmain);
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 8px;
+    text-decoration: none;
+    display: inline-block;
+}
+.authbtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 25px rgba(0,212,255,0.4);
+    color: #fff;
+}
+
+.authbtn-outline {
+    background: transparent;
+    border: 1.5px solid rgba(0,212,255,0.4);
+    color: var(--loginprimary);
+    box-shadow: none;
+}
+.authbtn-outline:hover {
+    background: rgba(0,212,255,0.08);
+    box-shadow: none;
+    color: var(--loginprimary);
+}
+
+.autherror {
+    background: rgba(255,50,50,0.1);
+    border: 1px solid rgba(255,50,50,0.3);
+    border-radius: 10px;
+    padding: 10px 14px;
+    color: #ff8888;
+    font-size: 0.85rem;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.authfooter {
+    margin-top: 22px;
+    font-size: 0.75rem;
+    color: var(--logintextmuted);
+    letter-spacing: 0.5px;
+}
+
+/* ===== DASHBOARD (setelah login) ===== */
+.dashfoto {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid var(--loginprimary);
+    box-shadow: 0 0 20px rgba(0,212,255,0.35);
+    margin: 6px auto 16px;
+    display: block;
+}
+
+.dashbadge {
+    display: inline-block;
+    background: rgba(0,212,255,0.12);
+    border: 1px solid rgba(0,212,255,0.3);
+    color: var(--loginprimary);
+    font-family: var(--loginfontdisplay);
+    font-size: 0.72rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 20px;
+    margin-bottom: 16px;
+}
+
+.dashtitle {
+    font-family: var(--loginfontdisplay);
+    font-size: 1.3rem;
+    color: #7fffb0;
+    margin-bottom: 10px;
+}
+
+.dashinfo {
+    background: rgba(255,255,255,0.04);
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 22px;
+}
+.dashinfo p {
+    margin: 4px 0;
+    font-size: 0.92rem;
+    color: var(--logintext);
+}
+.dashinfo span {
+    color: var(--logintextmuted);
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-right: 6px;
+}
+
+.dashactions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}

@@ -1,0 +1,255 @@
+/* adam668.css - Style Form Sewa PS Adam NIM 668 */
+
+.formwrapper668 {
+    padding: 20px 24px 24px;
+}
+
+.formgroup668 {
+    margin-bottom: 14px;
+}
+
+.formlabel668 {
+    display: block;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #8888aa;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 6px;
+}
+
+.forminput668,
+.formselect668,
+.formtextarea668 {
+    width: 100%;
+    background: rgba(255,255,255,0.05);
+    border: 1.5px solid rgba(255,255,255,0.1);
+    border-radius: 10px;
+    padding: 10px 14px;
+    color: #e0e0ff;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.95rem;
+    outline: none;
+    transition: all 0.25s ease;
+    resize: vertical;
+}
+.forminput668:focus,
+.formselect668:focus,
+.formtextarea668:focus {
+    border-color: #7b2ff7;
+    background: rgba(123,47,247,0.06);
+    box-shadow: 0 0 0 3px rgba(123,47,247,0.12);
+}
+.forminput668::placeholder,
+.formtextarea668::placeholder { color: #555577; }
+.formselect668 option { background: #1a1a2e; color: #e0e0ff; }
+
+/* Radio Buttons */
+.formradiogroup668 {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.formradio668 {
+    cursor: pointer;
+}
+.formradio668 input[type="radio"] {
+    display: none;
+}
+.radiobox668 {
+    display: inline-block;
+    padding: 8px 18px;
+    border-radius: 8px;
+    border: 1.5px solid rgba(123,47,247,0.35);
+    color: #8888aa;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    user-select: none;
+}
+.formradio668 input[type="radio"]:checked + .radiobox668 {
+    background: rgba(123,47,247,0.25);
+    border-color: #7b2ff7;
+    color: #b57bff;
+    box-shadow: 0 0 12px rgba(123,47,247,0.3);
+}
+.radiobox668:hover {
+    border-color: #7b2ff7;
+    color: #b57bff;
+}
+
+/* Range Slider */
+.formrange668 {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+.formrangeinput668 {
+    flex: 1;
+    -webkit-appearance: none;
+    height: 6px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 3px;
+    outline: none;
+    cursor: pointer;
+}
+.formrangeinput668::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #7b2ff7, #00d4ff);
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(123,47,247,0.5);
+}
+.formrangevalue668 {
+    font-family: 'Orbitron', monospace;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #7b2ff7;
+    min-width: 55px;
+    text-align: right;
+}
+
+.formbtn668 {
+    width: 100%;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #7b2ff7, #00d4ff);
+    color: #fff;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 6px;
+}
+.formbtn668:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 0 25px rgba(123,47,247,0.45);
+}
+.formbtn668:disabled { opacity: 0.7; cursor: not-allowed; }
+
+/* ===== RESULT AREA ===== */
+.formresult668 { margin-top: 16px; }
+
+.resultsuccess668 {
+    background: linear-gradient(135deg, rgba(123,47,247,0.1), rgba(0,212,255,0.06));
+    border: 1px solid rgba(123,47,247,0.35);
+    border-radius: 14px;
+    padding: 20px;
+}
+.resultbadge668 {
+    font-family: 'Orbitron', monospace;
+    font-size: 0.95rem;
+    color: #7b2ff7;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+.resultcode668 {
+    background: rgba(123,47,247,0.15);
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 0.85rem;
+    color: #8888aa;
+    margin-bottom: 14px;
+}
+.resultcode668 strong {
+    color: #b57bff;
+    font-family: 'Orbitron', monospace;
+    font-size: 1rem;
+}
+.resultlist668 { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
+.resultrow668 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+.resultrow668 span { font-size: 0.8rem; color: #8888aa; }
+.resultrow668 strong { font-size: 0.9rem; color: #e0e0ff; text-align: right; }
+.resultmsg668 {
+    font-size: 0.82rem;
+    color: #8888aa;
+    margin: 0;
+    padding-top: 10px;
+    border-top: 1px solid rgba(255,255,255,0.08);
+}
+
+.resulterror668 {
+    background: rgba(255,50,50,0.1);
+    border: 1px solid rgba(255,50,50,0.3);
+    border-radius: 10px;
+    padding: 14px 18px;
+    color: #ff8888;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 600;
+}
+
+/* ===== OOP DEMO OUTPUT (Riwayat Sewa) ===== */
+.oopdemo668 {
+    background: linear-gradient(135deg, rgba(123,47,247,0.08), rgba(0,212,255,0.05));
+    border: 1px solid rgba(123,47,247,0.3);
+    border-radius: 14px;
+    padding: 16px 18px;
+    margin-bottom: 18px;
+}
+.oopdemo668 h4 {
+    font-family: 'Orbitron', monospace;
+    font-size: 0.9rem;
+    color: #7b2ff7;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.oopdemo668 ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.oopdemo668 li {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.85rem;
+    color: #e0e0ff;
+    padding: 8px 12px;
+    background: rgba(255,255,255,0.04);
+    border-left: 3px solid #7b2ff7;
+    border-radius: 6px;
+}
+
+/* ===== TAMBAHAN: Kartu tersendiri untuk tiap item Riwayat Sewa ===== */
+/* Blok ini murni tambahan, tidak mengubah/menghapus style yang sudah ada di atas */
+.riwayatcard668 {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.riwayatrow668 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 2px 0;
+}
+.riwayatlabel668 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.72rem;
+    color: #8888aa;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+.riwayatvalue668 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.85rem;
+    color: #e0e0ff;
+    font-weight: 700;
+    text-align: right;
+}

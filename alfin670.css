@@ -1,0 +1,201 @@
+/* alfin670.css - Style Form Booking Alfin NIM 670 */
+
+.formwrapper670 {
+    padding: 20px 24px 24px;
+}
+
+.formgroup670 {
+    margin-bottom: 14px;
+}
+
+.formrow670 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.formlabel670 {
+    display: block;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: #8888aa;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    margin-bottom: 6px;
+}
+
+.forminput670,
+.formselect670 {
+    width: 100%;
+    background: rgba(255,255,255,0.05);
+    border: 1.5px solid rgba(255,255,255,0.1);
+    border-radius: 10px;
+    padding: 10px 14px;
+    color: #e0e0ff;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.95rem;
+    outline: none;
+    transition: all 0.25s ease;
+}
+.forminput670:focus,
+.formselect670:focus {
+    border-color: #00d4ff;
+    background: rgba(0,212,255,0.06);
+    box-shadow: 0 0 0 3px rgba(0,212,255,0.12);
+}
+.forminput670::placeholder { color: #555577; }
+.formselect670 option { background: #1a1a2e; color: #e0e0ff; }
+
+.formcheckgroup670 {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+.formcheck670 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #e0e0ff;
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+.formcheck670 input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    accent-color: #00d4ff;
+    cursor: pointer;
+}
+
+.formbtn670 {
+    width: 100%;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #00d4ff, #7b2ff7);
+    color: #fff;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 700;
+    font-size: 1rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 6px;
+}
+.formbtn670:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 0 25px rgba(0,212,255,0.4);
+}
+.formbtn670:disabled { opacity: 0.7; cursor: not-allowed; }
+
+/* ===== RESULT AREA ===== */
+.formresult670 { margin-top: 16px; }
+
+.resultsuccess670 {
+    background: linear-gradient(135deg, rgba(0,212,255,0.1), rgba(123,47,247,0.08));
+    border: 1px solid rgba(0,212,255,0.35);
+    border-radius: 14px;
+    padding: 20px;
+}
+.resultsuccess670 h4 {
+    font-family: 'Orbitron', monospace;
+    font-size: 1rem;
+    color: #00d4ff;
+    margin-bottom: 14px;
+}
+.resultgrid670 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 6px 10px;
+    margin-bottom: 12px;
+}
+.resultgrid670 span {
+    font-size: 0.8rem;
+    color: #8888aa;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+.resultgrid670 strong {
+    font-size: 0.9rem;
+    color: #e0e0ff;
+}
+.resultmsg670 {
+    font-size: 0.85rem;
+    color: #8888aa;
+    margin: 0;
+    border-top: 1px solid rgba(255,255,255,0.08);
+    padding-top: 10px;
+}
+
+.resulterror670 {
+    background: rgba(255,50,50,0.1);
+    border: 1px solid rgba(255,50,50,0.3);
+    border-radius: 10px;
+    padding: 14px 18px;
+    color: #ff8888;
+    font-family: 'Rajdhani', sans-serif;
+    font-weight: 600;
+}
+
+/* ===== OOP DEMO OUTPUT (Daftar Booking) ===== */
+.oopdemo670 {
+    background: linear-gradient(135deg, rgba(0,212,255,0.08), rgba(123,47,247,0.06));
+    border: 1px solid rgba(0,212,255,0.3);
+    border-radius: 14px;
+    padding: 16px 18px;
+    margin-bottom: 18px;
+}
+.oopdemo670 h4 {
+    font-family: 'Orbitron', monospace;
+    font-size: 0.9rem;
+    color: #00d4ff;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.oopdemo670 ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.oopdemo670 li {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.85rem;
+    color: #e0e0ff;
+    padding: 8px 12px;
+    background: rgba(255,255,255,0.04);
+    border-left: 3px solid #00d4ff;
+    border-radius: 6px;
+}
+
+/* ===== TAMBAHAN: Kartu tersendiri untuk tiap item Daftar Booking ===== */
+/* Blok ini murni tambahan, tidak mengubah/menghapus style yang sudah ada di atas */
+.riwayatcard670 {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+.riwayatrow670 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 2px 0;
+}
+.riwayatlabel670 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.72rem;
+    color: #8888aa;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+.riwayatvalue670 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 0.85rem;
+    color: #e0e0ff;
+    font-weight: 700;
+    text-align: right;
+}
